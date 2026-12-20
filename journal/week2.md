@@ -1,18 +1,18 @@
 # Week 2 – Study and Installation of Full-Stack Technologies
 
 ## Objective
-To study the purpose of Node.js, React.js, MongoDB, Express.js, and Angular, and understand how to install and verify each technology.
+To understand the purpose of Node.js, React.js, MongoDB, Express.js, and Angular, and learn their basic installation and setup procedures.
 
 ## 1. Node.js
 
 ### Study
-Node.js is a JavaScript runtime that allows JavaScript to run outside a web browser. It is commonly used to build server-side applications, APIs, and development tools. It includes npm for managing packages.
+Node.js is a JavaScript runtime that executes JavaScript outside a web browser. It is widely used for server-side applications, APIs, and development tools. npm is included to manage packages.
 
 ### Installation and Verification
-1. Visit the official Node.js website: https://nodejs.org/
-2. Download the recommended LTS version for the operating system.
-3. Run the installer and follow the installation instructions.
-4. Open a new terminal and verify the installation:
+1. Visit https://nodejs.org/.
+2. Download the recommended LTS installer for your operating system.
+3. Run the installer and follow the setup instructions.
+4. Open a new terminal and check the installed versions:
 
 ```bash
 node --version
@@ -22,10 +22,10 @@ npm --version
 ## 2. React.js
 
 ### Study
-React is a JavaScript library for building user interfaces. It uses reusable components and supports state-driven updates. React is commonly used to create single-page applications.
+React is a JavaScript library used to build user interfaces. It uses reusable components and helps create interactive single-page applications.
 
 ### Installation and Setup
-1. Install Node.js and npm first.
+1. Install Node.js and npm.
 2. Create a React project using Vite:
 
 ```bash
@@ -35,32 +35,32 @@ npm install
 npm run dev
 ```
 
-3. Open the local address displayed in the terminal to view the application.
+3. Open the local URL shown in the terminal to view the application.
 
-Official documentation: https://react.dev/
+Documentation: https://react.dev/
 
 ## 3. MongoDB
 
 ### Study
-MongoDB is a NoSQL document database. It stores information as flexible, JSON-like BSON documents grouped into collections. It is useful when an application needs a document-oriented data model.
+MongoDB is a NoSQL document database. It stores data as BSON documents organized into collections. It is often used by applications that need a flexible document-based data model.
 
 ### Installation and Setup
-1. Visit the official MongoDB Community Server download page: https://www.mongodb.com/try/download/community
-2. Select the operating system and download the Community Server installer.
-3. Run the installer and follow the setup instructions. Choose the service configuration offered by the installer.
-4. Optionally install MongoDB Compass, a graphical tool for viewing databases and collections.
-5. Connect to the local MongoDB server using Compass or a MongoDB client.
+1. Visit https://www.mongodb.com/try/download/community.
+2. Select the operating system and download MongoDB Community Server.
+3. Run the installer and follow the setup instructions.
+4. MongoDB Compass can optionally be installed as a graphical interface for working with databases.
+5. Use Compass or a MongoDB client to connect to the local server.
 
-Official documentation: https://www.mongodb.com/docs/
+Documentation: https://www.mongodb.com/docs/
 
 ## 4. Express.js
 
 ### Study
-Express.js is a lightweight web framework for Node.js. It simplifies the creation of web servers and REST APIs through routing, middleware, and request/response handling.
+Express.js is a web framework for Node.js. It simplifies the development of web servers and REST APIs using routing and middleware.
 
 ### Installation and Setup
 1. Create a project folder and open it in the terminal.
-2. Initialize a Node.js project and install Express:
+2. Initialize the project and install Express:
 
 ```bash
 mkdir express-demo
@@ -69,7 +69,7 @@ npm init -y
 npm install express
 ```
 
-3. Create a file named `server.js` with a basic server:
+3. Create a file named `server.js`:
 
 ```javascript
 const express = require('express');
@@ -82,11 +82,11 @@ app.get('/', (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`Server running at http://localhost:${PORT}`);
+  console.log(`Server running on port ${PORT}`);
 });
 ```
 
-4. Start the server:
+4. Run the server:
 
 ```bash
 node server.js
@@ -94,28 +94,28 @@ node server.js
 
 5. Visit `http://localhost:3000` in a browser.
 
-Official documentation: https://expressjs.com/
+Documentation: https://expressjs.com/
 
 ## 5. Angular
 
 ### Study
-Angular is a TypeScript-based web application framework. It provides features such as components, routing, forms, dependency injection, and tools for building structured applications.
+Angular is a TypeScript-based framework for building web applications. It includes features such as components, routing, forms, and dependency injection.
 
 ### Installation and Setup
 1. Install Node.js and npm.
-2. Install the Angular CLI:
+2. Install Angular CLI:
 
 ```bash
 npm install -g @angular/cli
 ```
 
-3. Verify the CLI installation:
+3. Verify the installation:
 
 ```bash
 ng version
 ```
 
-4. Create and run a new Angular project:
+4. Create and run a project:
 
 ```bash
 ng new my-angular-app
@@ -123,15 +123,15 @@ cd my-angular-app
 ng serve --open
 ```
 
-Official documentation: https://angular.dev/
+Documentation: https://angular.dev/
 
 ## Study Experiment and Observations
-I studied the role of each technology in a full-stack application and reviewed its installation workflow. Node.js provides the runtime, Express.js can handle server routes and APIs, and MongoDB can store application data. React and Angular are alternative choices for building the front-end user interface; they are not normally required together in the same application.
+I studied the purpose of each technology and reviewed its basic installation process. Node.js provides the JavaScript runtime, Express.js can be used to create server routes and APIs, and MongoDB stores application data. React and Angular are two alternative front-end choices; a project generally selects one rather than needing both.
 
-The commands above provide a basic setup workflow. Installation and successful execution should be verified in the local development environment.
+The commands in this journal describe the setup workflow. The installation and successful execution of each tool should be checked on the local computer.
 
 ## Outcome
-I learned the purpose of the five technologies and the basic commands used to install or create projects with them. I also understood how a front end, back end, and database can work together in a full-stack application.
+I learned the role of all five technologies and the basic commands used to install or create projects with them. I also understood how a front end, back end, and database can work together in a full-stack application.
 
 ## Conclusion
-This week's study introduced the main tools used in a JavaScript-based full-stack development environment. These technologies provide a starting point for building and testing a simple web application.
+This week's study introduced the main technologies used in a JavaScript-based full-stack development environment and prepared me to build a basic web application.
